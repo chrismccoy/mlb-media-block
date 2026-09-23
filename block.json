@@ -1,0 +1,20 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "mlb-media-block/video",
+	"version": "1.2.0",
+	"title": "MLB Video",
+	"category": "media",
+	"icon": "video-alt3",
+	"description": "Import and embed MLB.com videos.",
+	"keywords": [ "mlb", "video", "baseball", "import", "embed", "sports" ],
+	"textdomain": "mlb-media-block",
+	"attributes": {},
+	"supports": {
+		"html": false,
+		"multiple": false,
+		"reusable": false
+	},
+	"editorScript": "mlb-media-block-editor",
+	"editorStyle": "mlb-media-block-editor-style"
+}
